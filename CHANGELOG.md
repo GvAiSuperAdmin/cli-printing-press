@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.30.0](https://github.com/mvanhorn/cli-printing-press/compare/v4.29.0...v4.30.0) (2026-07-20)
+
+
+### Features
+
+* **platform:** enforce fleet output semantics ([#3687](https://github.com/mvanhorn/cli-printing-press/issues/3687)) ([0e72412](https://github.com/mvanhorn/cli-printing-press/commit/0e724120277ce6bc52204d7f24014adce0947b4e))
+* **platform:** generate multitenancy runtime core ([#3682](https://github.com/mvanhorn/cli-printing-press/issues/3682)) ([ae1f46b](https://github.com/mvanhorn/cli-printing-press/commit/ae1f46bafca1bc32417c678d4cfc9bab8dced19e))
+
 ## [4.29.0](https://github.com/mvanhorn/cli-printing-press/compare/v4.28.0...v4.29.0) (2026-07-16)
 
 
